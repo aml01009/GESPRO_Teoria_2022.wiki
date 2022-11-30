@@ -8,7 +8,7 @@ _Ainhoa Rodrigo Obregón_ <br>
 _Rodrigo Rodríguez Fernández_ <br>
 
 
-# **SOFTWARE ORGANIZACIÓN EQUIPO DE F1**
+# **GOF: SOFTWARE ORGANIZACIÓN EQUIPO DE F1**
 ## Seguimiento del proyecto <br><br>
 1º Elegimos el proyecto a realizar <br>
 2º Definimos los roles de los integrantes del equipo <br>
