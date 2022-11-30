@@ -9,6 +9,10 @@ _Rodrigo Rodríguez Fernández_ <br>
 
 
 # **SOFTWARE ORGANIZACION EQUIPO DE F1**
-## seguimiento del proyecto
+## seguimiento del proyecto <br><br>
+1º Elegimos el proyecto a realizar <br>
+2º Definimos los roles de los integrantes del equipo <br>
+3º Empezamos a definir las funcionalidades del proyecto <br>
+4º Una vez que tenemos las funcionalidades del proyecto, el siguiente paso ha sido crear las historias de los usuarios <br>
 
 
