@@ -9,6 +9,6 @@ _Rodrigo Rodríguez Fernández_ <br>
 
 
 # **SOFTWARE ORGANIZACION EQUIPO DE F1**
-##seguimiento del proyecto
+## seguimiento del proyecto
 
 
