@@ -23,22 +23,21 @@ Enlace del acta de carrera con informe de la FIA en cuestión
 ### 2. Ver mapas motor
 Descrpción:
 ~~~
-Nos permite visualizar 
+Nos permite visualizar las configuraciones del coche previas a la carrera
 ~~~
-Estimación: 
+Estimación:
 ~~~
 Tiene una estimación de 1,75
 ~~~
 Dependencias: 
 ~~~
 Depende de la historia de usuario 5 
-Finalización de las carreras y provocar acciones antirreglamentarias
+Finalización de los entrenamientos para poner la configuración adecuada
 ~~~
 Condiciones de satisfacción: 
 ~~~
-Ordenar por cantidad de tiempo, ordenar por fecha  
-Breve descripción del motivo 
-Enlace del acta de carrera con informe de la FIA en cuestión
+Condución perfecta para el piloto
+Guardado de configuraciones previas
 ~~~
 ### 3. Gestión piezas y recambios vehículos
 Descrpción:
