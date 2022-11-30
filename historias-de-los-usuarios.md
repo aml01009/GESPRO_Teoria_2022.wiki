@@ -2,7 +2,8 @@
 ### 1. Historial de Sanciones
 Descrpción:
 ~~~
-Nos permite ver la lista con los Gran Premios, y el valor y tiempo de las sanciones que tenga un corredor
+Nos permite ver la lista con los Gran Premios, y el valor 
+y tiempo de las sanciones que tenga un corredor
 ~~~
 Estimación: 
 ~~~
@@ -42,7 +43,8 @@ Enlace del acta de carrera con informe de la FIA en cuestión
 ### 3. Gestión piezas y recambios vehículos
 Descrpción:
 ~~~
-Nos permite ver y gestionar el modelo de las piezas incluidas en cada vehiculo, y los posibles recambios en caso de averia
+Nos permite ver y gestionar el modelo de las piezas incluidas en cada 
+vehiculo, y los posibles recambios en caso de averia
 ~~~
 Estimación: 
 ~~~
@@ -70,11 +72,13 @@ Tiene una estimación de 1,25
 Dependencias: 
 ~~~
 Depende de la historia de usuario 5 
-Al finalizar cada premio se actualiza la tabla con los nuevos puntos que obtienen los pilotos 
+Al finalizar cada premio se actualiza la tabla con 
+los nuevos puntos que obtienen los pilotos 
 ~~~
 Condiciones de satisfacción: 
 ~~~
-En la clasificación tenemos que apreciar el nombre de los pilotos, puntos, victorias y podios obtenidos 
+En la clasificación tenemos que apreciar el nombre 
+de los pilotos, puntos, victorias y podios obtenidos 
 ~~~
 ### 5. Menú principal
 Descrpción:
@@ -97,7 +101,8 @@ Poder acceder a las demás tareas sin mucha dificultad
 ### 6. Sistema de Registro
 Descrpción:
 ~~~
-Nos permite entrar en la aplicación y en el menú principal para poder realizar los demás tareas
+Nos permite entrar en la aplicación y en el 
+menú principal para poder realizar los demás tareas
 ~~~
 Estimación: 
 ~~~
