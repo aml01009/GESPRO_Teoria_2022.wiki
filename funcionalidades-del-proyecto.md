@@ -1,6 +1,8 @@
 ###  Introducción 
 En esta parte del proyecto hemos definido y separado las funcionalidades del proyecto según su categoria.<br><br>
 
+### Funcionalidades del proyecto
+
 * Gestión usuario
   * Login
   * Logout
