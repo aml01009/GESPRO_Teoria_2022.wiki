@@ -32,4 +32,13 @@ En esta parte del proyecto hemos definido y separado las funcionalidades del pro
   * Foro
   * Sección de noticias de interes
 
+* Normas FIA
+  * Gestionar presupuesto
+  * Añadir y gestionar viajes
+
+Se adjunto imagen y enlace de las funcionalidades en MIRO: <br>
+[Nuestro miro](https://miro.com/welcomeonboard/SUhydEFndW1XRFZZQmRsOWppeGttZWhjalZwTFBsQ1l6QzNMY25FNXc1YUJwWGZpa25LYXpLbzVHdERXRk1HdnwzMDc0NDU3MzY0OTY0OTAyNjYyfDI=?share_link_id=848085732567)<br><br>
+<img width="521" alt="imagen" src="https://user-images.githubusercontent.com/102759478/204782857-4f1de68f-1370-4d75-b287-c5ec79360742.png">
+
+
 
