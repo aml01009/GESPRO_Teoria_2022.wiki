@@ -9,7 +9,7 @@ _Rodrigo Rodríguez Fernández_ <br>
 
 
 # **SOFTWARE ORGANIZACIÓN EQUIPO DE F1**
-## seguimiento del proyecto <br><br>
+## Seguimiento del proyecto <br><br>
 1º Elegimos el proyecto a realizar <br>
 2º Definimos los roles de los integrantes del equipo <br>
 3º Empezamos a definir las [[funcionalidades del proyecto]] <br>
