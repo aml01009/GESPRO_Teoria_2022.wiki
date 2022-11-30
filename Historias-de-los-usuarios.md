@@ -1,4 +1,3 @@
-# HISTORIAS DE USUARIO #
 ### 1. Historial de Sanciones
 Descrpción:
 ~~~
